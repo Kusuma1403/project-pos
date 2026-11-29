@@ -1,5 +1,8 @@
 <?php
 /** @var string $title */
+
+use App\Controllers\Kategori;
+
 /** @var string $action */
 /** @var array $kategori */
 ?>
@@ -8,6 +11,8 @@
 
 <?= $this->section('content') ?>
 <h1><?= esc($title) ?></h1>
+
+<h3>Jumlah Kategori: <?= count($kategori) ?></h3>
 
 <?php if (session()->getFlashdata('success')): ?>
     <p class="ok"><?= esc(session()->getFlashdata('success')) ?></p>

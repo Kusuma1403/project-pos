@@ -36,6 +36,7 @@ class KategoriModel extends Model
         'nama' => [
             'required'   => 'Nama kategori wajib diisi.',
             'min_length' => 'Nama kategori minimal 3 karakter.',
+            'max_length' => 'Nama kategori maksimal 100 karakter.',
             'is_unique'  => 'Nama kategori sudah dipakai.',
         ],
     ];
