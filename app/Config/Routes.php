@@ -15,6 +15,7 @@ $routes->get('produk/new', 'Produk::new');
 $routes->post('produk', 'Produk::create');
 $routes->get('produk/(:num)/edit', 'Produk::edit/$1');
 $routes->post('produk/(:num)', 'Produk::update/$1');
+$routes->get('profil', 'Profil::index');
 
 service('auth')->routes($routes);
 $routes->post('produk/(:num)/delete', 'Produk::delete/$1');
