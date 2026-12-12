@@ -19,6 +19,14 @@
     </style>
 </head>
 <body>
+    <?php if (auth()->loggedIn()): ?>
+        <p>
+            Masuk Sebagai <b><?= esc(auth()->user()->username) ?></b> |
+            <a href="<?= site_url('logout') ?>">Keluar</a>
+        </p>
+    <?php endif ?>
+
     <?= $this->renderSection('content') ?>
 </body>
+
 </html>

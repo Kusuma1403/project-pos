@@ -18,7 +18,6 @@
     <p>Belum ada produk.</p>
 <?php else: ?>
 <table>
-    
     <tr><th>Nama</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Nilai Stok</th><th>Aksi</th></tr>
     <?php foreach ($produk as $row): ?>
         <tr>
