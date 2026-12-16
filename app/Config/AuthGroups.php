@@ -23,7 +23,7 @@ class AuthGroups extends ShieldAuthGroups
      * --------------------------------------------------------------------
      * The group that a newly registered user is added to.
      */
-    public string $defaultGroup = 'user';
+    public string $defaultGroup = 'kasir';
 
     /**
      * --------------------------------------------------------------------
@@ -61,6 +61,10 @@ class AuthGroups extends ShieldAuthGroups
             'title'       => 'Beta User',
             'description' => 'Has access to beta-level features.',
         ],
+        'kasir' => [
+            'title'       => 'Kasir',
+            'description' => 'Melayani penjualan, hanya melihat produk.',
+        ],
     ];
 
     /**
@@ -79,6 +83,9 @@ class AuthGroups extends ShieldAuthGroups
         'users.edit'          => 'Can edit existing non-admin users',
         'users.delete'        => 'Can delete existing non-admin users',
         'beta.access'         => 'Can access beta-level features',
+        'produk.lihat'        => 'Boleh melihat daftar produk',
+        'produk.kelola'       => 'Boleh tambah, ubah, hapus produk',
+        'kategori.kelola'     => 'Boleh mengelola kategori',
     ];
 
     /**
@@ -101,6 +108,8 @@ class AuthGroups extends ShieldAuthGroups
             'users.edit',
             'users.delete',
             'beta.access',
+            'produk.*',
+            'kategori.*',
         ],
         'developer' => [
             'admin.access',
@@ -113,5 +122,8 @@ class AuthGroups extends ShieldAuthGroups
         'beta' => [
             'beta.access',
         ],
+        'kasir' => [
+            'produk.lihat',
+        ]
     ];
 }

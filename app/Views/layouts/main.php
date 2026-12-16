@@ -21,7 +21,8 @@
 <body>
     <?php if (auth()->loggedIn()): ?>
         <p>
-            Masuk Sebagai <b><?= esc(auth()->user()->username) ?></b> |
+            Masuk sebagai <b><?= esc(auth()->user()->username) ?></b>
+            (<?= esc(implode(', ', auth()->user()->getGroups() ?? [])) ?>)  |
             <a href="<?= site_url('logout') ?>">Keluar</a>
         </p>
     <?php endif ?>

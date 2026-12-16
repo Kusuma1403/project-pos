@@ -78,8 +78,8 @@ class Auth extends ShieldAuth
         'login'             => '/produk',
         'logout'            => 'login',
         'force_reset'       => '/',
-        'permission_denied' => '/',
-        'group_denied'      => '/',
+        'permission_denied' => 'produk',
+        'group_denied'      => 'produk',
     ];
 
     /**
