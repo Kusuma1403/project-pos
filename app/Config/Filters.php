@@ -34,6 +34,7 @@ class Filters extends BaseFilters
         'forcehttps'    => ForceHTTPS::class,
         'pagecache'     => PageCache::class,
         'performance'   => PerformanceMetrics::class,
+        'apiizin'       => \App\Filters\ApiIzin::class,
     ];
 
     /**
@@ -73,9 +74,9 @@ class Filters extends BaseFilters
     public array $globals = [
         'before' => [
             // 'honeypot',
-            // 'csrf',
+            'csrf'    => ['except' => 'api/*'],
             // 'invalidchars',
-            'session' => ['except' => ['login*', 'register', 'auth/a/*', 'logout']],
+            'session' => ['except' => ['login*', 'register', 'auth/a/*', 'logout', 'api/*']],
         ],
         'after' => [
             // 'honeypot',
@@ -97,7 +98,7 @@ class Filters extends BaseFilters
      * @var array<string, list<string>>
      */
     public array $methods = [
-        'POST' => ['csrf'],
+        'POST' => [],
     ];
 
     /**
